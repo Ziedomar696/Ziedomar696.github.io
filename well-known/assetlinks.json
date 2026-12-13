@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.marassi.gatelog",
+    "sha256_cert_fingerprints": ["FD:33:D0:94:14:41:1D:BD:EC:7D:C4:F3:86:8F:59:57:C3:88:53:5C:6C:2A:FF:41:49:1B:CD:ED:CF:CF:56:C3"]
+  }
+}]
